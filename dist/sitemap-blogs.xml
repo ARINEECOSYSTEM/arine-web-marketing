@@ -2,9 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://arineecosystem.com/blogs</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://arineecosystem.com/blogs/manage-inventory-shopify-amazon-quick-commerce</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://arineecosystem.com/images/blog/manage-inventory-shopify-amazon-quick-commerce-arine.webp</image:loc></image:image>
+    <image:image><image:loc>https://arineecosystem.com/images/blog/smart-inventory-management-workflow-d2c-brands.webp</image:loc></image:image>
+    <image:image><image:loc>https://arineecosystem.com/images/blog/multichannel-inventory-management-dashboard-arine.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://arineecosystem.com/blogs/meta-ads-strategy-to-increase-repeat-purchases-d2c-india</loc>

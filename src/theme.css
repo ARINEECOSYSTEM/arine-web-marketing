@@ -366,3 +366,8 @@ body.lock .ann{max-height:0;opacity:0}
 .bauth p{margin:6px 0 0}.art-m a{color:var(--teal);font-weight:600}
 .bc-c.has-img{background:#F3F0EA;align-items:flex-start}
 .bc.big .bc-c.has-img img{object-fit:contain}
+
+/* in-article links */
+.prose a{color:var(--teal);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:color-mix(in srgb,var(--teal) 40%,transparent);transition:text-decoration-color .2s}
+.prose a:hover{text-decoration-color:var(--teal)}
+.bauth a{text-decoration:none}
