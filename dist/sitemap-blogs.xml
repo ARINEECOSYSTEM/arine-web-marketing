@@ -7,6 +7,15 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://arineecosystem.com/blogs/inventory-management-for-d2c-brands</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://arineecosystem.com/images/blog/inventory-management-d2c-brands-guide.webp</image:loc></image:image>
+    <image:image><image:loc>https://arineecosystem.com/images/blog/why-inventory-management-matters-d2c-brands.webp</image:loc></image:image>
+    <image:image><image:loc>https://arineecosystem.com/images/blog/d2c-inventory-sync-variant-stock-dashboard.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://arineecosystem.com/blogs/manage-inventory-shopify-amazon-quick-commerce</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
