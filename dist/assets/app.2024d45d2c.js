@@ -497,7 +497,7 @@ const careers=()=>`<section class="wrap ph2"><span class="eyebrow rv">Careers</s
 
 const POL={
  Privacy:[
-  ['Who we are and what this policy covers','Arine Ecosystem Pvt Ltd ("Arine") is the controller of account, billing and website data. For store, campaign and customer data you connect to Arine, we act as a processor or service provider on your behalf.'],
+  ['Who we are and what this policy covers','Dodoozy Information Technology LLP ("Arine") is the controller of account, billing and website data. For store, campaign and customer data you connect to Arine, we act as a processor or service provider on your behalf.'],
   ['Data we collect and why','We collect Google sign-in details; Meta account and campaign data, Facebook Page and Instagram identifiers and Meta access tokens; Shopify and WooCommerce store data; content you upload or generate; billing data handled through PayU; usage logs; and the messages you send to support. We use this data to run the service you ask for. We do not sell personal information or Meta Platform Data, and we do not use customer content or Meta data to train our own general-purpose AI models.'],
   ['Facebook and Meta integration','Campaigns created by Arine are created paused. You control activation and spend. The pages_read_engagement permission is used only for Page identity and engagement context.'],
   ['Service providers and connected platforms','We rely on hosting and infrastructure providers, Cloudflare, Apify, Pollinations and OpenRouter, PayU for payments, and the platforms you connect: Google, Meta, and Shopify or WooCommerce.'],
@@ -536,7 +536,7 @@ const POL={
   ['Preferences and functional cookies','These remember settings such as your preferences.'],
   ['How to control and opt out of cookies','You can control cookies in your browser settings, including Chrome, Firefox and Safari. A Google Analytics opt-out add-on is also available. Blocking essential or payment cookies may prevent you from logging in or cause billing failures.']]};
 const POLT={Privacy:'Privacy Policy',Terms:'Terms of Service','Data deletion':'Data Deletion',Refunds:'Refund and Cancellation',Cookies:'Cookie Policy'};
-const POLD={Privacy:'Arine Ecosystem Pvt Ltd · Last updated September 20, 2026',Terms:'Arine Ecosystem Pvt Ltd · Last updated September 20, 2026','Data deletion':'Last updated September 20, 2026',Refunds:'Arine Ecosystem Pvt Ltd',Cookies:'Arine Ecosystem Pvt Ltd'};
+const POLD={Privacy:'Dodoozy Information Technology LLP · Last updated September 20, 2026',Terms:'Dodoozy Information Technology LLP · Last updated September 20, 2026','Data deletion':'Last updated September 20, 2026',Refunds:'Dodoozy Information Technology LLP',Cookies:'Dodoozy Information Technology LLP'};
 A.POLT=POLT;A.POLD=POLD;
 
 const policy=()=>`<section class="wrap ph2"><span class="eyebrow rv">Policy</span><h1 class="h1 sm an">${H(['Clear','~terms.'])}</h1></section>
